@@ -2,7 +2,7 @@
 
 ![Banner](banner.png)
 
-# 👋 Hi, I'm Raaed Alkhateeb
+# 👋 Hi, I'm RAAED ALKHATEEB (YI1RM)
 ### RND Engineer
 
 **Firmware and hardware **
