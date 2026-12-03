@@ -3,9 +3,9 @@
 ![Banner](banner.png)
 
 # 👋 Hi, I'm Raaed Alkhateeb
-### 🚗 ECU & Automotive Engineer
+### RND Engineer
 
-**Firmware and hardware for cars: ECU Tester, K-Line, CAN-Bus, OBD-II**
+**Firmware and hardware **
 
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-blue?style=flat-square&logo=gmail)](mailto:raaedalkhateeb6@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/raaedalkhateeb6-ship-it?style=social)](https://github.com/raaedalkhateeb6-ship-it)
