@@ -36,9 +36,9 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| **ECU-TSS Mini** | جهاز فحص عقل الصني على الطاولة، نسخة مصغرة من جهاز الاجراس | Arduino, K-Line |
-| **K-Line Reader** | قراءة RPM و الحرارة من K-Line بـ UNO + FC-04 | Arduino, ISO9141 |
-| **ECU Tester Program** | برنامج كمبيوتر يرسم المحرك والبخاخات | Python, C++ |
+| **ECU-TSS Mini** | Arduino, K-Line |
+| **K-Line Reader** |
+| **ECU Tester Program** 
 
 ### 📈 GitHub Stats
 
